@@ -1,0 +1,53 @@
+.auth-card {
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease-in-out;
+}
+
+.auth-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+input {
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #06b6d4; /* cyan-500 */
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.4);
+}
+
+button {
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.3);
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #4f46e5; /* indigo-600 for hover */
+    text-decoration: underline;
+}
+
+input[type="checkbox"] {
+    accent-color: #06b6d4; /* cyan-500 */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #f0fdfa, #e0f2fe);
+}
